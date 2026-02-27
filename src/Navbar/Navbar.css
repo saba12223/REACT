@@ -1,0 +1,128 @@
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #222;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+/* MENU */
+.right-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.right-menu li {
+  cursor: pointer;
+}
+
+/* LOGIN */
+.login {
+  background-color: #007bff;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+/* LOGOUT – BIG LETTERS */
+.logout {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff4444;
+  letter-spacing: 2px;
+}
+
+.logout:hover {
+  color: red;
+  transform: scale(1.1);
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .right-menu {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #222;
+    flex-direction: column;
+    width: 200px;
+    padding: 15px;
+    display: none;
+  }
+
+  .right-menu.open {
+    display: flex;
+  }
+}
+
+/* LOGIN POPUP */
+.login-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  border-radius: 6px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+}
+
+.login-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.close-btn {
+  background-color: red;
+  color: white;
+  border: none;
+}
+.username {
+  font-size: 16px;
+  color: #00ffcc;
+  font-weight: bold;
+}
+.shopping-images {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 0;
+}
+
+.shopping-images img {
+  width: 600px;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.shopping-images img:hover {
+  transform: scale(1.1);
+}
+
